@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "Quiz Solver AI Free",
+    "version": "1.0",
+    "description": "Menjawab soal kuis menggunakan Gemini AI secara gratis.",
+    "permissions": ["activeTab", "storage", "scripting"],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["content.js"]
+        }
+    ]
+}
